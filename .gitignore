@@ -1,0 +1,4 @@
+node_modules/
+.env
+data/airports_export.json
+logs/*.log
